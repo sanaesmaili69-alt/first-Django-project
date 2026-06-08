@@ -1,0 +1,32 @@
+{% load static %}
+{% load blog_tags %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--<h1>test1</h1>
+    <p>{% zarb 10 10 %}</p>-->
+    <form action="{% url 'website:test' %}" method="post">
+        {% csrf_token %}
+        {{form}}
+        <button type="submit">send</button>
+    </form>
+</body>
+</html>
+<!--<label>name</label>
+        <input name="name" type="text"><br>
+        <label>email</label>
+        <input name="email" type="email"><br>
+        <label>subject</label>
+        <input name="subject" type="text"><br>
+        <label>message</label>
+        <input name="message" type="text"><br>
+        <label>staatus</label>
+        <input name="staatus" type="checkbox"><br>
+        <label>discription</label>
+        <input name="discription" type="text"><br>
+        -->
