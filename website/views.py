@@ -17,25 +17,7 @@ def contact (request):
         form =PostModelForm(request.POST)
         if form.is_valid():
             form.save()
-    form =PostModelForm()   
+    else:
+        form =PostModelForm()   
     return render(request , 'website/contact.html',{'form':form})     
-        #print('poste')
-    #elif request.method == "GET":
-        #print('gete')    
-    #return render(request, 'website/test.html')
-    ##############################################
-        #name = request.POST.get('name')
-        #email = request.POST.get('email')
-        #subject = request.POST.get('subject')
-        #dicription = request.POST.get('discription')
-        #message = request.POST.get('message')
-        #status = request.POST.get('status')
-       # print(name,email,subject,dicription,message,status)
-        #obj= posts()
-        #obj.name = name
-        #obj.email = email
-        #obj.discription = discription
-        #obj.subject = subject
-#def test2 (request):
-    #return render(request , 'website/test.html')
-    
+        

@@ -8,6 +8,7 @@ class NameForm(forms.Form):
     subject = forms.CharField(max_length=100)
     status = forms.BooleanField(required=False)
     discription = forms.CharField(widget=forms.Textarea)
+    #image = forms.ImageField(upload_to='posts/images/', blank=True , null=True)
     
 class PostModelForm(forms.ModelForm):
     class Meta:

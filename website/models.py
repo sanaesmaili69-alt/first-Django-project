@@ -9,7 +9,7 @@ class posts(models.Model):
     subject = models.CharField(max_length=100)
     status = models.BooleanField(default=False)
     discription = models.TextField(blank=True)
-    # image = models.ImageField(upload_to='posts/images/',blank=True , null=True)
+    image = models.ImageField(upload_to='posts/images/',blank=True , null=True)
     created_at = models.DateTimeField(auto_now_add=True)
     created_at = models.DateTimeField(auto_now=True)
     
